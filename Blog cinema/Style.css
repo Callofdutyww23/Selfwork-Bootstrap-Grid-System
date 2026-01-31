@@ -1,0 +1,95 @@
+.list{
+    list-style: none;
+    text-align: center;
+    padding: 10px;
+    font-family: "Roboto Mono", monospace;
+    color: rgba(246, 197, 5, 0.716);
+    
+}
+
+
+.list:hover{
+    text-decoration: underline red;
+}
+
+
+.Principal{
+    animation-name: bounce;
+    border-radius: 10px;
+    border-style: none ;
+    color: rgba(246, 197, 5, 0.716)
+}
+
+.bixi{
+     font-family: "Roboto Mono", monospace ;
+    font-weight: 400;
+    font-style: normal;
+}
+h1{
+    font-family: "Roboto Mono", monospace ;
+    color: rgba(246, 197, 5, 0.716);
+}
+
+h2{
+    font-family: "Lora", serif;
+    display: flex;
+    justify-content: center;
+
+}
+
+h3{
+    font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+}
+
+.card {
+        
+    border-radius: 10px;
+    
+    
+  
+  
+}
+
+.card img {
+  width: 100%;
+  height: 600px;        
+  object-fit: cover;   
+  border-radius: 10px;
+}
+
+.articles {
+  flex-wrap: wrap;
+  margin-left: 2px;
+  margin-right: 2px;
+  
+
+}
+
+@media screen and (max-width:600px) {
+  .articles {
+    flex-direction: column;
+    }
+}
+
+.Milena{
+    justify-content: center;
+    background-color: rgb(219, 180, 39);
+}
+
+a{
+    text-decoration: none;
+    color: blueviolet;
+}
+
+li{
+    list-style: none;
+    
+}
+button{
+    border-radius: 10px;
+    border-style: none;
+    
+}
